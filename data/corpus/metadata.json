@@ -1,0 +1,57 @@
+{
+  "AMD_2022_10K.pdf": {
+    "doc_id": "AMD_2022_10K",
+    "title": "AMD 2022 10K",
+    "source_url": "https://ir.amd.com/sec-filings/content/0000002488-23-000047/0000002488-23-000047.pdf",
+    "company": "AMD",
+    "sector": "Information Technology",
+    "year": 2022,
+    "doc_type": "10k",
+    "department": "Finance",
+    "dataset": "FinanceBench (CC BY-NC 4.0)"
+  },
+  "AMERICANEXPRESS_2022_10K.pdf": {
+    "doc_id": "AMERICANEXPRESS_2022_10K",
+    "title": "American Express 2022 10K",
+    "source_url": "https://s26.q4cdn.com/747928648/files/doc_financials/2022/q4/AMEX-10K-4Q22.pdf",
+    "company": "American Express",
+    "sector": "Financials",
+    "year": 2022,
+    "doc_type": "10k",
+    "department": "Finance",
+    "dataset": "FinanceBench (CC BY-NC 4.0)"
+  },
+  "BOEING_2022_10K.pdf": {
+    "doc_id": "BOEING_2022_10K",
+    "title": "Boeing 2022 10K",
+    "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000012927/c93682a4-8b3c-4251-a2ed-97c4e474a214.pdf",
+    "company": "Boeing",
+    "sector": "Industrials",
+    "year": 2022,
+    "doc_type": "10k",
+    "department": "Finance",
+    "dataset": "FinanceBench (CC BY-NC 4.0)"
+  },
+  "PEPSICO_2022_10K.pdf": {
+    "doc_id": "PEPSICO_2022_10K",
+    "title": "PepsiCo 2022 10K",
+    "source_url": "https://pepsico.gcs-web.com/static-files/d051bdd6-c6d2-4814-826f-ece589b88d4c",
+    "company": "PepsiCo",
+    "sector": "Consumer Staples",
+    "year": 2022,
+    "doc_type": "10k",
+    "department": "Finance",
+    "dataset": "FinanceBench (CC BY-NC 4.0)"
+  },
+  "3M_2018_10K.pdf": {
+    "doc_id": "3M_2018_10K",
+    "title": "3M 2018 10K",
+    "source_url": "https://investors.3m.com/financials/sec-filings/content/0001558370-19-000470/0001558370-19-000470.pdf",
+    "company": "3M",
+    "sector": "Industrials",
+    "year": 2018,
+    "doc_type": "10k",
+    "department": "Finance",
+    "dataset": "FinanceBench (CC BY-NC 4.0)"
+  }
+}
