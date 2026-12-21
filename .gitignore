@@ -1,10 +1,2 @@
-__pycache__/
-*.pyc
-.venv/
-venv/
-.env
-.streamlit/secrets.toml
-data/beir/
-data/results/
-.pytest_cache/
-.DS_Store
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
